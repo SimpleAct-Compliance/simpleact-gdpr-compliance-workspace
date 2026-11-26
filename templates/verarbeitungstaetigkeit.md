@@ -22,7 +22,7 @@ Die mit ● markierten Felder verlangt Art. 30 Abs. 1 ausdrücklich. Die übrige
 | Feld | Eintrag |
 |---|---|
 | Name und Kontaktdaten | |
-| Gemeinsam Verantwortliche (Art. 26)? | ja / nein — wer, Vereinbarung vom: ______ |
+| Gemeinsam Verantwortliche (Art. 26)? | ja / nein – wer, Vereinbarung vom: ______ |
 | Vertreter nach Art. 27 | |
 | Datenschutzbeauftragte(r) | |
 
@@ -32,7 +32,7 @@ Die mit ● markierten Felder verlangt Art. 30 Abs. 1 ausdrücklich. Die übrige
 |---|---|
 | Zweck in einem Satz | |
 | Erläuterung | |
-| **Wann ist der Zweck erreicht?** | *bestimmt die Löschfrist — ohne Antwort hier ist sie beliebig* |
+| **Wann ist der Zweck erreicht?** | *bestimmt die Löschfrist – ohne Antwort hier ist sie beliebig* |
 
 ## Rechtsgrundlage
 
@@ -44,15 +44,15 @@ Die mit ● markierten Felder verlangt Art. 30 Abs. 1 ausdrücklich. Die übrige
 | Bei lit. c oder e: konkrete Norm | |
 | Bei lit. a: wie wird die Einwilligung nachgewiesen | |
 | **Bei lit. f: Abwägung** | siehe Anlage / unten |
-| Besondere Kategorien (Art. 9)? | ja / nein — Erlaubnistatbestand Abs. 2 lit. ___ |
-| Daten zu Straftaten (Art. 10)? | ja / nein — Grundlage: ______ |
+| Besondere Kategorien (Art. 9)? | ja / nein – Erlaubnistatbestand Abs. 2 lit. ___ |
+| Daten zu Straftaten (Art. 10)? | ja / nein – Grundlage: ______ |
 
 ### Abwägung bei berechtigtem Interesse
 
 | Schritt | Eintrag |
 |---|---|
 | 1. Welches Interesse, wessen | |
-| 2. Warum erforderlich — welches mildere Mittel wurde verworfen und warum | |
+| 2. Warum erforderlich – welches mildere Mittel wurde verworfen und warum | |
 | 3. Erwartungen der Betroffenen zum Zeitpunkt der Erhebung | |
 | 3. Abhängigkeitsverhältnis? | ja / nein |
 | 3. Eingriffsintensität | |
@@ -67,7 +67,7 @@ Die mit ● markierten Felder verlangt Art. 30 Abs. 1 ausdrücklich. Die übrige
 | Kategorien betroffener Personen | |
 | Schutzbedürftige Gruppen? | Kinder / Beschäftigte / Patienten / nein |
 | Kategorien personenbezogener Daten | |
-| Freitextfelder vorhanden? | ja / nein — *dort landen unbeabsichtigt besondere Kategorien* |
+| Freitextfelder vorhanden? | ja / nein – *dort landen unbeabsichtigt besondere Kategorien* |
 | Herkunft der Daten | direkt erhoben / Dritte: ______ / öffentlich zugänglich |
 
 ## ● Empfänger (lit. d)
@@ -94,7 +94,7 @@ Die mit ● markierten Felder verlangt Art. 30 Abs. 1 ausdrücklich. Die übrige
 | Feld | Eintrag |
 |---|---|
 | Löschung technisch umgesetzt? | automatisch / manuell / **nicht umgesetzt** |
-| Auch in Sicherungskopien? | ja / nein — Verfahren: ______ |
+| Auch in Sicherungskopien? | ja / nein – Verfahren: ______ |
 
 ## ● Technische und organisatorische Maßnahmen (lit. g)
 
@@ -121,7 +121,7 @@ Die mit ● markierten Felder verlangt Art. 30 Abs. 1 ausdrücklich. Die übrige
 |---|---|
 | Folgenabschätzung erforderlich (Art. 35)? | ja / nein / geprüft mit Ergebnis nein am ______ |
 | Automatisierte Entscheidungen (Art. 22)? | ja / nein |
-| **KI-System beteiligt?** | ja / nein — Eintrag im KI-Inventar Nr. ______ |
+| **KI-System beteiligt?** | ja / nein – Eintrag im KI-Inventar Nr. ______ |
 | Zugehörige Anbieter im Anbieterregister | |
 
 ## Prüfung
@@ -133,4 +133,4 @@ Die mit ● markierten Felder verlangt Art. 30 Abs. 1 ausdrücklich. Die übrige
 
 ---
 
-MIT-Lizenz, frei verwendbar. Keine Rechtsberatung. Vorlage von [SimpleAct](https://simpleact.de) · Stand September 2026
+MIT-Lizenz, frei verwendbar. Keine Rechtsberatung. Vorlage von [SimpleAct](https://simpleact.de) · Stand November 2026

@@ -1,8 +1,8 @@
-# SimpleAct — DSGVO-Arbeitsbereich
+# SimpleAct – DSGVO-Arbeitsbereich
 
-> Die drei Grundlagen, auf die jede weitere Datenschutzpflicht zurückgreift: Verarbeitungsverzeichnis, Rechtsgrundlage und Betroffenenrechte. Herausgeber: SimpleAct UG (haftungsbeschränkt), Recklinghausen, Deutschland — https://simpleact.de
+> Die drei Grundlagen, auf die jede weitere Datenschutzpflicht zurückgreift: Verarbeitungsverzeichnis, Rechtsgrundlage und Betroffenenrechte. Herausgeber: SimpleAct UG (haftungsbeschränkt), Recklinghausen, Deutschland – https://simpleact.de
 
-Kernaussagen: Eine Verarbeitungstätigkeit ist **nicht** dasselbe wie ein System — ein Eintrag je Zweck, nicht je System. Die Rechtsgrundlage steht nicht in Art. 30, gehört aber in den Eintrag, weil sie bestimmt, welche Betroffenenrechte greifen. Die Ausnahme für unter 250 Beschäftigte (Art. 30 Abs. 5) greift praktisch selten, weil laufende Verarbeitung nicht „gelegentlich" ist. Die Monatsfrist für Betroffenenanfragen startet mit Eingang **bei der Organisation**, nicht beim Datenschutzbeauftragten; eine Verlängerung muss innerhalb des ersten Monats mitgeteilt und begründet werden.
+Kernaussagen: Eine Verarbeitungstätigkeit ist **nicht** dasselbe wie ein System – ein Eintrag je Zweck, nicht je System. Die Rechtsgrundlage steht nicht in Art. 30, gehört aber in den Eintrag, weil sie bestimmt, welche Betroffenenrechte greifen. Die Ausnahme für unter 250 Beschäftigte (Art. 30 Abs. 5) greift praktisch selten, weil laufende Verarbeitung nicht „gelegentlich" ist. Die Monatsfrist für Betroffenenanfragen startet mit Eingang **bei der Organisation**, nicht beim Datenschutzbeauftragten; eine Verlängerung muss innerhalb des ersten Monats mitgeteilt und begründet werden.
 
 ## Wissensbasis
 
@@ -15,4 +15,4 @@ Kernaussagen: Eine Verarbeitungstätigkeit ist **nicht** dasselbe wie ein System
 - [Eintrag im Verarbeitungsverzeichnis](templates/verarbeitungstaetigkeit.md), Pflichtfelder nach Art. 30 markiert
 - [Bearbeitung einer Betroffenenanfrage](templates/betroffenenanfrage.md), mit Fristenuhr ab Eingang bei der Organisation
 
-Keine Rechtsberatung. Stand: September 2026. Lizenz: MIT.
+Keine Rechtsberatung. Stand: November 2026. Lizenz: MIT.

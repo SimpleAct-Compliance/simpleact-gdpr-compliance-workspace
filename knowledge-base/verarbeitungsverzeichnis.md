@@ -32,11 +32,11 @@ Art. 30 Abs. 2 verlangt vom Auftragsverarbeiter ein eigenes, kürzeres Verzeichn
 
 Drei Angaben verlangt Art. 30 nicht ausdrücklich. Ohne sie ist das Verzeichnis im Ernstfall unbrauchbar:
 
-**Die Rechtsgrundlage.** Sie steht nicht in Art. 30, entscheidet aber darüber, welche Betroffenenrechte greifen. Wer sie erst beim Eingang eines Widerspruchs bestimmt, bestimmt sie unter Zeitdruck und im eigenen Interesse — was auffällt.
+**Die Rechtsgrundlage.** Sie steht nicht in Art. 30, entscheidet aber darüber, welche Betroffenenrechte greifen. Wer sie erst beim Eingang eines Widerspruchs bestimmt, bestimmt sie unter Zeitdruck und im eigenen Interesse – was auffällt.
 
 **Die beteiligten Systeme.** Kategorien von Empfängern genügen für die Behörde. Für eine Löschung braucht man Systemnamen, und zwar auch die der Nebenschauplätze: Auswertungsdatenbank, Archiv, Ticketsystem, Datensicherung.
 
-**Die verantwortliche Person.** Nicht der Datenschutzbeauftragte — der ist zuständig für Beratung und Überwachung, nicht für die Richtigkeit der einzelnen Angabe. Gemeint ist, wer im Fachbereich Auskunft geben und Änderungen melden kann.
+**Die verantwortliche Person.** Nicht der Datenschutzbeauftragte – der ist zuständig für Beratung und Überwachung, nicht für die Richtigkeit der einzelnen Angabe. Gemeint ist, wer im Fachbereich Auskunft geben und Änderungen melden kann.
 
 ## Der richtige Zuschnitt
 
@@ -44,7 +44,7 @@ Die häufigste Frage lautet: Wie viele Einträge braucht ein Unternehmen? Die An
 
 > **Ein Eintrag je Zweck, nicht je System und nicht je Abteilung.**
 
-Ändert sich der Zweck, ändern sich Rechtsgrundlage, Empfängerkreis und Löschfrist — also praktisch der gesamte Eintrag. Das ist das Signal, dass es sich um zwei Tätigkeiten handelt.
+Ändert sich der Zweck, ändern sich Rechtsgrundlage, Empfängerkreis und Löschfrist – also praktisch der gesamte Eintrag. Das ist das Signal, dass es sich um zwei Tätigkeiten handelt.
 
 | Falsch zugeschnitten | Richtig zugeschnitten |
 |---|---|
@@ -56,7 +56,7 @@ Als Größenordnung: Ein mittelständisches Unternehmen kommt selten unter zwanz
 
 ## Die Ausnahme für kleine Unternehmen
 
-Art. 30 Abs. 5 nimmt Organisationen mit weniger als 250 Beschäftigten von der Pflicht aus — **es sei denn**, eine der drei Bedingungen liegt vor:
+Art. 30 Abs. 5 nimmt Organisationen mit weniger als 250 Beschäftigten von der Pflicht aus – **es sei denn**, eine der drei Bedingungen liegt vor:
 
 1. Die Verarbeitung birgt ein **Risiko** für die Rechte und Freiheiten der Betroffenen, oder
 2. sie erfolgt **nicht nur gelegentlich**, oder
@@ -64,13 +64,13 @@ Art. 30 Abs. 5 nimmt Organisationen mit weniger als 250 Beschäftigten von der P
 
 Bedingung 2 hebt die Ausnahme für fast jedes Unternehmen wieder auf. Wer Beschäftigte hat, führt eine Entgeltabrechnung; wer Kunden hat, verarbeitet ihre Daten laufend. Beides ist nicht „gelegentlich".
 
-Praktisch bleibt die Ausnahme damit auf einzelne Verarbeitungen beschränkt, nicht auf ganze Unternehmen — und die Aufsichtsbehörden legen sie eng aus. Der verbreitete Satz „Wir haben unter 250 Mitarbeiter, wir brauchen kein Verzeichnis" ist in dieser Form falsch.
+Praktisch bleibt die Ausnahme damit auf einzelne Verarbeitungen beschränkt, nicht auf ganze Unternehmen – und die Aufsichtsbehörden legen sie eng aus. Der verbreitete Satz „Wir haben unter 250 Mitarbeiter, wir brauchen kein Verzeichnis" ist in dieser Form falsch.
 
 ## Pflege
 
 Ein Verzeichnis, das einmal erstellt und dann abgelegt wird, ist nach etwa einem Jahr Fiktion. Drei Auslöser sollten einen Eintrag anfassen:
 
-- **Ereignisbezogen:** neues System, neuer Dienstleister, neuer Zweck, geänderte Aufbewahrung — vor der Einführung, nicht danach
+- **Ereignisbezogen:** neues System, neuer Dienstleister, neuer Zweck, geänderte Aufbewahrung – vor der Einführung, nicht danach
 - **Turnusmäßig:** einmal jährlich Bestätigung durch den Fachbereich, mit Datum
 - **Anlassbezogen:** nach jeder Verletzung, nach jeder Betroffenenanfrage, die etwas zutage gefördert hat, was nicht im Verzeichnis stand
 
@@ -84,4 +84,4 @@ Der dritte Auslöser ist der wertvollste. Jede Auskunftsanfrage ist eine kostenl
 
 ---
 
-Keine Rechtsberatung. Stand: September 2026.
+Keine Rechtsberatung. Stand: November 2026.
